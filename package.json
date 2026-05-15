@@ -1,13 +1,17 @@
 {
   "name": "valentino-beauti-clinic",
   "version": "2.0.0",
-  "description": "Premium Ladies Beauty Parlour Website — Stitch Design System",
+  "description": "Premium Ladies & Kids Beauty Parlour Website",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "build": "npm install --build-from-source"
   },
-  "keywords": ["beauty", "parlour", "salon", "stitch"],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["beauty", "parlour", "salon", "ladies", "kids"],
   "author": "Valentino Beauti Clinic",
   "license": "ISC",
   "dependencies": {
