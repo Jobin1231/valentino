@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>VALENTINO BEAUTI CLINIC | Where Beauty Meets Elegance</title>
+<meta name="description" content="Premium beauty parlour for ladies and kids in Bangalore. Hair, skin, nails, bridal. Book your appointment today."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="/css/style.css"/>
+<style>
+/* SPLASH */
+#splash{position:fixed;inset:0;z-index:9999;background:#050505;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity 1s ease,visibility 1s ease}
+#splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+.splash-bg{position:absolute;inset:0;background:radial-gradient(ellipse at center,#1a0a0f 0%,#050505 70%)}
+.splash-icon{position:absolute;opacity:0;animation:floatIn 1s ease forwards}
+.splash-icon svg{stroke:#c8974e;fill:none;stroke-width:1.2;opacity:0.15}
+.splash-center{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center}
+.sp-tag{font-family:'Jost',sans-serif;font-size:0.6rem;font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#c8974e;opacity:0;animation:fadeUp 0.8s ease 1.2s forwards;margin-bottom:1.8rem}
+.sp-name{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4.5rem);font-weight:900;letter-spacing:0.06em;color:#fff;opacity:0;animation:fadeUp 1s ease 0.6s forwards;line-height:1;margin-bottom:0.4rem}
+.sp-name em{color:#c8974e;font-style:italic}
+.sp-sub{font-family:'Jost',sans-serif;font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:rgba(255,255,255,0.3);opacity:0;animation:fadeUp 0.8s ease 1.6s forwards;margin-bottom:2rem}
+.sp-line{width:0;height:1px;background:linear-gradient(to right,transparent,#c8974e,transparent);animation:lineGrow 1s ease 1s forwards;margin:0 auto 0.4rem}
+.sp-btn{opacity:0;animation:fadeUp 0.8s ease 2.2s forwards;font-family:'Jost',sans-serif;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:#c8974e;background:transparent;border:1px solid rgba(200,151,78,0.3);padding:0.75rem 2.5rem;cursor:pointer;transition:all .3s;margin-top:0.5rem}
+.sp-btn:hover{background:#c8974e;color:#050505}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes lineGrow{from{width:0}to{width:140px}}
+@keyframes floatIn{from{opacity:0;transform:scale(0.5)}to{opacity:1;transform:scale(1)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--dx,5px),var(--dy,-8px))}}
+</style>
+</head>
+<body>
+
+<!-- ═══ SPLASH ═══ -->
+<div id="splash">
+  <div class="splash-bg"></div>
+  <!-- Scissors SVG top-left -->
+  <div class="splash-icon" style="top:16%;left:20%;animation:floatIn 1s ease 0.2s forwards,drift 5s ease-in-out 1.2s infinite;--dx:-6px;--dy:-9px">
+    <svg width="80" height="80" viewBox="0 0 80 80">
+      <circle cx="18" cy="18" r="9"/><circle cx="62" cy="18" r="9"/>
+      <line x1="25" y1="25" x2="58" y2="58"/><line x1="55" y1="25" x2="22" y2="58"/>
+    </svg>
+  </div>
+  <!-- Comb SVG bottom-right -->
+  <div class="splash-icon" style="bottom:18%;right:18%;animation:floatIn 1s ease 0.5s forwards,drift 6s ease-in-out 1.5s infinite;--dx:6px;--dy:7px">
+    <svg width="110" height="48" viewBox="0 0 110 48">
+      <rect x="4" y="4" width="102" height="14" rx="3"/>
+      <line x1="14" y1="18" x2="14" y2="44"/><line x1="28" y1="18" x2="28" y2="44"/>
+      <line x1="42" y1="18" x2="42" y2="44"/><line x1="56" y1="18" x2="56" y2="44"/>
+      <line x1="70" y1="18" x2="70" y2="44"/><line x1="84" y1="18" x2="84" y2="44"/>
+      <line x1="98" y1="18" x2="98" y2="44"/>
+    </svg>
+  </div>
+  <!-- Razor SVG top-right -->
+  <div class="splash-icon" style="top:14%;right:18%;animation:floatIn 1s ease 0.3s forwards,drift 7s ease-in-out 1.3s infinite;--dx:8px;--dy:-6px">
+    <svg width="110" height="36" viewBox="0 0 110 36">
+      <rect x="4" y="8" width="76" height="20" rx="4"/>
+      <polygon points="80,8 106,18 80,28"/>
+      <line x1="14" y1="18" x2="72" y2="18"/>
+    </svg>
+  </div>
+  <!-- Mirror SVG bottom-left -->
+  <div class="splash-icon" style="bottom:16%;left:18%;animation:floatIn 1s ease 0.4s forwards,drift 5.5s ease-in-out 1.4s infinite;--dx:-5px;--dy:7px">
+    <svg width="52" height="80" viewBox="0 0 52 80">
+      <ellipse cx="26" cy="28" rx="22" ry="26"/>
+      <rect x="22" y="54" width="8" height="20" rx="2"/>
+    </svg>
+  </div>
+  <!-- Brush SVG top-center -->
+  <div class="splash-icon" style="top:10%;left:48%;animation:floatIn 1s ease 0.35s forwards,drift 6s ease-in-out 1.35s infinite;--dx:4px;--dy:-7px">
+    <svg width="130" height="28" viewBox="0 0 130 28">
+      <rect x="4" y="8" width="84" height="12" rx="3"/>
+      <ellipse cx="110" cy="14" rx="16" ry="9"/>
+    </svg>
+  </div>
+  <!-- Center -->
+  <div class="splash-center">
+    <div class="sp-tag">Ladies &amp; Kids &middot; Premium Beauty Clinic</div>
+    <div class="sp-name">VALENTINO<br/><em>Beauti Clinic</em></div>
+    <div class="sp-line"></div>
+    <div class="sp-sub">Bangalore &middot; Est. 2014</div>
+    <button class="sp-btn" onclick="enterSite()">Enter &rarr;</button>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">VALENTINO<span>Beauti Clinic &middot; Est. 2014</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#booking" class="nav-cta">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenu">Close &times;</button>
+  <a href="#services" class="mobile-link">Services</a>
+  <a href="#gallery" class="mobile-link">Gallery</a>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#testimonials" class="mobile-link">Reviews</a>
+  <a href="#booking" class="mobile-link">Book</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Ladies &amp; Kids &middot; Premium Salon</div>
+    <h1 class="reveal-l">Where <em>Beauty</em><br/>Becomes Art</h1>
+    <p class="hero-sub reveal-l" id="heroTagline">Experience the finest beauty treatments in a sanctuary crafted for women and kids. Precision. Luxury. You.</p>
+    <div class="hero-actions reveal">
+      <a href="#booking" class="btn btn-gold">Reserve Your Session &rarr;</a>
+      <a href="#services" class="btn btn-ghost">Explore Services</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="/images/services/svc_bridal.png" alt="Valentino Beauti Clinic" fetchpriority="high"/>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong id="heroYears">10+</strong><span>Years</span></div>
+      <div class="hero-stat"><strong id="heroClients">5000+</strong><span>Clients</span></div>
+      <div class="hero-stat"><strong id="heroTeam">15+</strong><span>Experts</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Our Expertise</div>
+      <h2 class="section-title">Premium Services</h2>
+      <p class="section-sub">Every treatment performed with artistry and care, using only the finest products.</p>
+    </div>
+    <div class="filter-tabs reveal" id="serviceTabs">
+      <button class="filter-tab active" data-cat="All">All</button>
+      <button class="filter-tab" data-cat="Hair">Hair</button>
+      <button class="filter-tab" data-cat="Skin">Skin</button>
+      <button class="filter-tab" data-cat="Nails">Nails</button>
+      <button class="filter-tab" data-cat="Bridal">Bridal</button>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+      <div class="spinner-wrap"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">Transformations</h2>
+      <p class="section-sub">A glimpse into the artistry that sets us apart.</p>
+    </div>
+    <div id="galleryGrid" class="gallery-grid reveal">
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_bridal.png')">
+        <img src="/images/services/svc_bridal.png" alt="Bridal" loading="lazy"/>
+        <div class="gallery-overlay"><span>Bridal</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_hair_coloring.png')">
+        <img src="/images/services/svc_hair_coloring.png" alt="Hair Coloring" loading="lazy"/>
+        <div class="gallery-overlay"><span>Hair Coloring</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_lash_extension.png')">
+        <img src="/images/services/svc_lash_extension.png" alt="Lash Extension" loading="lazy"/>
+        <div class="gallery-overlay"><span>Lash Extension</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_manicure.png')">
+        <img src="/images/services/svc_manicure.png" alt="Manicure" loading="lazy"/>
+        <div class="gallery-overlay"><span>Manicure</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_hydrafacial.png')">
+        <img src="/images/services/svc_hydrafacial.png" alt="Hydrafacial" loading="lazy"/>
+        <div class="gallery-overlay"><span>Hydrafacial</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('/images/services/svc_keratin.png')">
+        <img src="/images/services/svc_keratin.png" alt="Keratin" loading="lazy"/>
+        <div class="gallery-overlay"><span>Keratin</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img reveal-l">
+      <img src="/images/services/svc_hair_style.png" alt="Our Story"/>
+    </div>
+    <div class="about-content reveal-r">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">A Sanctuary of<br/>Beauty &amp; Wellness</h2>
+      <p class="about-quote">"Every woman deserves to feel extraordinary. We make that happen."</p>
+      <p class="about-text" id="aboutText">Valentino Beauti Clinic is a premium beauty parlour for ladies and kids, dedicated to making every client feel their most beautiful. With over a decade of expertise, our certified professionals deliver the latest beauty treatments in a safe, hygienic, and luxurious environment.</p>
+      <div class="about-stats">
+        <div class="about-stat"><strong id="statYears">10+</strong><span>Years</span></div>
+        <div class="about-stat"><strong id="statClients">5000+</strong><span>Clients</span></div>
+        <div class="about-stat"><strong id="statTeam">15+</strong><span>Experts</span></div>
+      </div>
+      <div class="about-badges">
+        <div class="about-badge">100% Hygienic &amp; Safe Environment</div>
+        <div class="about-badge">Certified Expert Stylists &amp; Therapists</div>
+        <div class="about-badge">Ladies &amp; Kids &mdash; Always Safe &amp; Welcoming</div>
+        <div class="about-badge">Premium International Products Only</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Client Love</div>
+      <h2 class="section-title">What They Say</h2>
+    </div>
+    <div class="testimonials-grid" id="testimonialsTrack">
+      <div class="spinner-wrap"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BOOKING ═══ -->
+<section id="booking">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Reservations</div>
+      <h2 class="section-title">Book an Appointment</h2>
+      <p class="section-sub">Reserve your spot online &mdash; we confirm within the hour.</p>
+    </div>
+    <div class="booking-wrap reveal">
+      <div class="booking-info">
+        <h3>Find Us</h3>
+        <p>Walk in or book in advance. We are delighted to welcome you.</p>
+        <ul class="contact-list">
+          <li><span class="ci-label">Location</span><span id="bookingAddress">42, Rose Garden Complex, MG Road, Bangalore</span></li>
+          <li><span class="ci-label">Phone</span><span id="bookingPhone">+91 98765 43210</span></li>
+          <li><span class="ci-label">Hours</span><span id="bookingHours">09:00 &ndash; 19:00</span></li>
+          <li><span class="ci-label">Days</span><span id="bookingDays">Monday &ndash; Saturday</span></li>
+        </ul>
+      </div>
+      <div class="booking-form-wrap">
+        <div id="bookingFormWrap">
+          <div class="booking-error" id="bookingError"></div>
+          <form id="bookingForm">
+            <div class="form-row">
+              <div class="form-group"><label>Full Name *</label><input id="bName" type="text" placeholder="Your name" required/></div>
+              <div class="form-group"><label>Phone *</label><input id="bPhone" type="tel" placeholder="+91 00000 00000" required/></div>
+            </div>
+            <div class="form-group"><label>Email</label><input id="bEmail" type="email" placeholder="your@email.com"/></div>
+            <div class="form-group"><label>Service *</label>
+              <select id="bService" required><option value="">Select a service...</option></select>
+            </div>
+            <div class="form-group"><label>Date *</label><input id="bDate" type="date" required/></div>
+            <div class="form-group">
+              <label>Time Slot *</label>
+              <div class="slots-grid" id="slotsGrid">
+                <p style="font-size:.75rem;color:var(--muted);grid-column:1/-1">Choose a date to see available slots</p>
+              </div>
+              <input type="hidden" id="bSlot"/>
+            </div>
+            <div class="form-group"><label>Special Notes</label><textarea id="bNotes" placeholder="Any requests or preferences..."></textarea></div>
+            <button type="submit" class="btn btn-gold" id="bookingSubmit" style="width:100%;justify-content:center;margin-top:0.5rem">Confirm Appointment &rarr;</button>
+          </form>
+        </div>
+        <div class="success-msg" id="successMsg">
+          <p style="font-size:2rem;color:var(--gold);margin-bottom:1rem">&#10022;</p>
+          <h3>Appointment Confirmed</h3>
+          <p style="margin-top:0.5rem">We will reach you to confirm your slot.</p>
+          <button class="btn btn-ghost" onclick="resetBookingForm()" style="margin-top:2rem">Book Another &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+        <div class="info-item">
+          <div class="info-icon">&#9673;</div>
+          <div><h4>Address</h4><p id="contactAddress">42, Rose Garden Complex, MG Road, Bangalore &ndash; 560001</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">&#9743;</div>
+          <div><h4>Phone</h4><p id="contactPhone">+91 98765 43210</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">&#9993;</div>
+          <div><h4>Email</h4><p id="contactEmail">hello@valentinobeuticlinic.com</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">&#9202;</div>
+          <div><h4>Hours</h4><p id="contactHours">Mon&ndash;Sat, 9AM &ndash; 7PM</p></div>
+        </div>
+      </div>
+      <div class="map-wrap" id="mapWrap">
+        <p style="font-size:0.75rem;color:var(--muted);letter-spacing:.15em;text-transform:uppercase">Map configured in admin settings</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo">VALENTINO<span>Beauti Clinic</span></a>
+        <p>A premium beauty sanctuary for ladies &amp; kids &mdash; where every visit is a luxurious, transformative experience.</p>
+        <div class="social-links">
+          <a href="#" id="footerInsta" aria-label="Instagram">In</a>
+          <a href="#" id="footerFb" aria-label="Facebook">Fb</a>
+          <a href="#" id="footerWa" aria-label="WhatsApp">Wa</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Hair Treatments</a></li>
+          <li><a href="#services">Skin &amp; Facial</a></li>
+          <li><a href="#services">Nails</a></li>
+          <li><a href="#services">Bridal Package</a></li>
+          <li><a href="#services">Lash Extension</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#booking">Book Now</a></li>
+          <li><a href="/admin">Admin Panel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 VALENTINO BEAUTI CLINIC. All rights reserved.</p>
+      <p>Crafted for the ladies &amp; kids of Bangalore</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a class="whatsapp-float" id="whatsappBtn" href="#" aria-label="WhatsApp">WA</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">Close &times;</button>
+  <img id="lightboxImg" src="" alt="Gallery"/>
+</div>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

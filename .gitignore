@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Database files (contains real customer data)
+*.db
+*.db-shm
+*.db-wal
+
+# Uploaded images (user content)
+uploads/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp files
+check-images.js
